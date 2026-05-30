@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Aadesh 👋
 
-<!--
-**aadeshbomble/aadeshbomble** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Engineering Student | AI & Automation Enthusiast**
 
-Here are some ideas to get you started:
+- 🔭 Currently learning Python, ML, and AI automation
+- 🌱 Building hands-on projects to sharpen my skills
+- 👯 Looking for remote internships in AI/automation/software
+- ⚡ Fun fact: Started with Mechanical Engineering, now diving into AI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+
+Python | C | Machine Learning | Git | Automation
+
+## 📫 Connect
+
+[LinkedIn](https://linkedin.com/in/aadeshbomble) | [Email](mailto:aadeshbomble1@gmail.com)
